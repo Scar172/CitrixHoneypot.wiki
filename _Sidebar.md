@@ -1,5 +1,5 @@
 ## Startpagina
 - [Home](Home)
   - [Uitleg over de dienst](Installatie)
-  - [Handleiding](Handleiding)
+  - [PRIO Hoog beschrijving](Handleiding)
   - [API Reference](API-Reference)
