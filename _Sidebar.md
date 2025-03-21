@@ -1,5 +1,5 @@
 ## Startpagina
 - [Home](Home)
-  - [Installatie](Installatie)
+  - [Uitleg over de dienst](Installatie)
   - [Handleiding](Handleiding)
   - [API Reference](API-Reference)
